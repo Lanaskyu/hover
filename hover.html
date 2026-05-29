@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 100px;
+        }
+
+        .card{
+            width: 80px;
+            height: 160px;
+            border: 2px solid black;
+            background-color: purple;
+            background-repeat: no-repeat;
+            background-size: contain;
+            transition: 1s;
+        }
+        .card:nth-child(odd):hover{
+            background-image: url("./roxogif.gif");
+            transform: rotate(130deg);
+        }
+
+        .card:nth-child(even){
+            background-color: yellow;
+        }
+
+        .card:nth-child(even):hover{
+            background-image: url("./narutogif.webp");
+            transform: rotate(-20deg);
+           
+        }
+
+        .card:nth-child(odd).active{
+            background-image: url("./jujutsu.png");
+            
+        }
+
+        .card:nth-child(even):active{
+            background-image: url("./naruto.jpg");
+            transform: rotate(-20deg);
+        }
+
+        
+    </style>
+    
+</body>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+</html>
